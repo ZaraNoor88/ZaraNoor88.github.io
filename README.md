@@ -1,9 +1,9 @@
-# ayeshaandleeb.github.io
+# zaranoor.github.io
 
-Academic homepage of **Ayesha Andleeb** — machine learning, deep learning, medical imaging
+Academic homepage of **Zara Noor** — machine learning, deep learning, medical imaging
 and LLM systems.
 
-Live: **https://ayeshaandleeb.github.io**
+Live: **https://zaranoor88.github.io/**
 
 ## Tech
 
@@ -65,6 +65,4 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-## License
 
-Content © Ayesha Andleeb. Code may be reused under the MIT License.
